@@ -41,6 +41,13 @@ p, li { color: var(--fg); }
 a { color: var(--accent); }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; margin: 24px 0; }
 .muted { color: var(--muted); font-size: 15px; }
+.yt-badge {
+  display: inline-flex; align-items: center; gap: 10px;
+  border: 1px solid var(--line); border-radius: 10px;
+  padding: 10px 14px; margin: 4px 0 16px; background: var(--card);
+}
+.yt-badge span { font-size: 15px; color: var(--muted); }
+.yt-badge b { color: var(--fg); }
 ul { padding-left: 22px; }
 li { margin: 6px 0; }
 footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
